@@ -1,7 +1,7 @@
 # Tools used by the bin/ scripts. The action itself needs only the runner's Python.
 [tools]
-"github:dependabot/cli" = "1.98.0"
+"github:dependabot/cli" = "1.99.0"
 jactionlint = { version = "2.7.0", workflow = "release.yaml" }
-ruff = "0.17.6"
+ruff = "0.17.7"
 shellcheck = "0.12.0"
 yq = "4.54.3"
