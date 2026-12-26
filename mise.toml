@@ -2,6 +2,6 @@
 [tools]
 "github:dependabot/cli" = "1.99.0"
 jactionlint = { version = "2.7.0", workflow = "release.yaml" }
-ruff = "0.17.7"
+ruff = "0.17.8"
 shellcheck = "0.12.0"
-yq = "4.54.3"
+yq = "4.55.1"
